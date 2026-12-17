@@ -192,6 +192,3 @@ The application was successfully launched and connected to the original local Ma
 
 This project demonstrates Java desktop development, MVC separation of concerns, JDBC integration, SQL queries, relational data modeling, transactions, and rule-based library workflows as part of university coursework.
 
-## Academic Context
-
-This project demonstrates Java desktop development, MVC separation of concerns, JDBC integration, SQL queries, relational data modeling, transactions, and rule-based library workflows as part of university coursework.
