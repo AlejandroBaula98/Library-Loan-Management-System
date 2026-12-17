@@ -1,4 +1,4 @@
-# Library Loan Management System
+# 📚 Library Loan Management System
 
 An academic desktop application developed in Java Swing using the Model–View–Controller (MVC) pattern and a MariaDB relational database. It simulates a university library's catalog, lending, returns, overdue fines, and reporting workflows.
 
